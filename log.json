@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28 13:29",
+ "generated": "2026-11-29 08:40",
  "errors": [],
  "entries": [
   {
@@ -1171,12 +1171,30 @@
     "FND",
     "LM2"
    ],
-   "topics": "Catch-up 1 (LM1+FND, 阿庭瑜珈室) completed after C1-C3 and 明白; Catch-up 2 (LM2 fit and forecast) taught, LM2 C1-C3 correct, awaiting F-test check questions and 明白",
+   "topics": "Catch-up 1 completed; Catch-up 2 (LM2) taught, C1-C3 correct; 阿樂 8-question F/joint F drill Q1-Q4 correct, awaiting Q5-Q8 and 明白",
    "status": "partial",
    "lesson": "partial",
-   "notes": "Morning warm-ups asked then skipped ungraded after 直接上堂. FND-001 graded 2. No quiz, no new cards or notes PDF. Not LM3 / not LM5 C1. Evening: if F-test checks still unanswered, no quiz and do not re-ask.",
+   "notes": "Morning warm-ups skipped ungraded after 直接上堂. FND-001 graded 2. Afternoon drill in progress (Q5 last prompt). No quiz, no new cards or notes PDF. Not LM3 / not LM5 C1. Evening: if Q5-Q8 still unanswered, no quiz and do not re-ask.",
    "cards_added": 0,
    "cards_reviewed": 1,
+   "cards_reviewed_auto": true
+  },
+  {
+   "date": "2026-11-29",
+   "source": "progress.md",
+   "plan_date": [
+    "2026-11-29"
+   ],
+   "subject": "QM",
+   "module": [
+    "LM2"
+   ],
+   "topics": "Catch-up 2 continuation (阿樂 Q5-Q8 joint F); no LM2 restart",
+   "status": "partial",
+   "lesson": "morning continuation sent (6 fresh warm-ups + 阿樂 Q5); awaiting Q5-Q8 and 明白",
+   "notes": "Progress follows lessons completed. No last-night quiz. Default 3-day warm-up all skipped as recent repeats (LM1-016 FND-013 LM1-009 LM1-015 FND-003 LM1-025 LM1-026 LM1-005). Asked 6 cards via --days 14 (LM2-008 LM2-009 FND-018 FND-019 LM3-018 LM3-019), pending grade. Not LM3 lesson / not LM5 C1.",
+   "cards_added": 0,
+   "cards_reviewed": 0,
    "cards_reviewed_auto": true
   }
  ]
