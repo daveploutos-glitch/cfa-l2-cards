@@ -1,25 +1,25 @@
 [
  {
   "file": "CFA_L2_Quant_筆記.pdf",
-  "url": "notes/CFA_L2_Quant_筆記.pdf?v=17db152e",
+  "url": "notes/CFA_L2_Quant_筆記.pdf?v=295f3c6c",
   "title": "Quant 筆記（最新版）",
   "subject": "QM",
   "chapter": "全部已教內容",
   "day": null,
   "latest": true,
   "date": "2026-12-05",
-  "size": 7266327
+  "size": 7266330
  },
  {
   "file": "CFA_L2_Quant_筆記_Day07.pdf",
-  "url": "notes/CFA_L2_Quant_筆記_Day07.pdf?v=17db152e",
+  "url": "notes/CFA_L2_Quant_筆記_Day07.pdf?v=295f3c6c",
   "title": "Quant 筆記（Day 07 版本）",
   "subject": "QM",
   "chapter": "Day 7 · LM5b",
   "day": 7,
   "latest": false,
   "date": "2026-12-05",
-  "size": 7266327,
+  "size": 7266330,
   "studied": "2026-10-08",
   "module": [
    "LM5b"
