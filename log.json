@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 14:26",
+ "generated": "2026-12-05 14:01",
  "errors": [],
  "entries": [
   {
@@ -1225,14 +1225,90 @@
    ],
    "subject": "QM",
    "module": [
-    "LM4"
+    "LM4",
+    "LM5"
    ],
-   "topics": "Catch-up 3 formally closed (P0+L1+L2); full LM4 reteach closed (influence analysis, dummy variables, logistic regression)",
-   "status": "done",
-   "lesson": "done",
-   "notes": "User overrode compact Catch-up 4 and asked for a full LM4 reteach; all three blocks locked. User said 明白了，LM4搞定 at about 14:19 HKT. No official leaked ABC quiz today; no stress score (no formal evening quiz). Teaching includes official English exam terms. 11/29 and 11/30 morning warm-ups remain ungraded. Next: LM1-LM4 review when the user is ready; LM5 C1 (originally 12/3) slips if that review slips.",
+   "topics": "Catch-up 3 closed; full LM4 reteach closed; full LM5 reteach started (trend models, covariance stationarity, AR(1) forecasts and mean-reverting level, residual autocorrelation t-test); 3 check questions pending",
+   "status": "partial",
+   "lesson": "LM4 done; LM5 in progress, not closed",
+   "notes": "After LM4 close at 14:19 HKT, user asked to start full LM5 from scratch and defer LM1-LM4 review. Teaching stopped about 17:24 HKT with residual-autocorrelation checks unanswered. Evening routine: no quiz, no new notes or cards, do not re-ask pending checks. Site left at 14:26 publish. Do not restart LM5 in the morning; do not restore old LM5 C1.",
    "day": 4,
    "cards_added": 1,
+   "cards_reviewed": 0,
+   "cards_reviewed_auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "source": "progress.md",
+   "plan_date": [
+    "2026-12-02"
+   ],
+   "subject": "QM",
+   "module": [
+    "LM5"
+   ],
+   "topics": "Full LM5 reteach continuation (residual autocorrelation t-test checks pending); no restart of locked blocks; LM1-LM4 review still deferred",
+   "status": "partial",
+   "lesson": "morning continuation sent (6 fresh warm-ups; Ajie 3 checks already in chat, not re-asked); awaiting answers and 明白",
+   "notes": "Progress follows lessons completed. No last-night quiz. Default 3-day warm-up all skipped as recent repeats. Asked 6 cards via --days 14 (LM2-019 LM2-018 LM3-011 LM3-005 LM3-004 LM3-007), pending grade. Skipped LM3-012 LM3-013 as too close to pending Ajie Q3. 11/29 and 11/30 ungraded warm-ups remain deferred. Do not open random walk, unit root, full seasonality, or ARCH until current block closes. Do not restore old LM5 C1. Do not insert LM1-LM4 review. Site left at 2026-12-01 14:26 publish.",
+   "cards_added": 0,
+   "cards_reviewed": 0,
+   "cards_reviewed_auto": true
+  },
+  {
+   "date": "2026-12-03",
+   "source": "progress.md",
+   "plan_date": [
+    "2026-12-03"
+   ],
+   "subject": "QM",
+   "module": [
+    "LM5"
+   ],
+   "topics": "Full LM5 reteach continuation (residual autocorrelation t-test checks still pending); no restart of locked blocks; old C1 not restored; LM1-LM4 review still deferred",
+   "status": "partial",
+   "lesson": "morning continuation sent (no new warm-ups; Ajie 3 checks already in chat, not re-asked)",
+   "notes": "Progress follows lessons completed, not the calendar C1 date. No last-night quiz. Default 3-day warm-up all skipped as recent repeats (dry-run only, not logged). Did not redraw --days 14 so as not to insert new questions before the current block closes. 12/2 six asked cards moved to deferred ungraded. 11/29 and 11/30 ungraded warm-ups remain deferred. Do not open random walk, unit root, full seasonality, or ARCH until current block closes. Do not restore old LM5 C1. Do not insert LM1-LM4 review. Site left at 2026-12-01 14:26 publish.",
+   "cards_added": 0,
+   "cards_reviewed": 0,
+   "cards_reviewed_auto": true
+  },
+  {
+   "date": "2026-12-04",
+   "source": "progress.md",
+   "plan_date": [
+    "2026-12-04"
+   ],
+   "subject": "QM",
+   "module": [
+    "LM5"
+   ],
+   "topics": "Full LM5 reteach continuation (residual autocorrelation t-test checks still pending); no restart of locked blocks; old C1 not restored; LM1-LM4 review still deferred",
+   "status": "partial",
+   "lesson": "morning continuation sent (no new warm-ups; Ajie 3 checks already in chat, not re-asked)",
+   "notes": "Progress follows lessons completed, not the calendar C1 date. No last-night quiz. Last in-chat lesson answers still 2026-12-01 afternoon. Default 3-day warm-up all skipped as exact repeats of the 12/3 skipped set (dry-run only, not logged). Did not redraw --days 14 so as not to insert new questions before the current block closes. 12/2 six asked cards remain deferred ungraded. 11/29 and 11/30 ungraded warm-ups remain deferred. Do not open random walk, unit root, full seasonality, or ARCH until current block closes. Do not restore old LM5 C1. Do not insert LM1-LM4 review. Site left at 2026-12-01 14:26 publish.",
+   "cards_added": 0,
+   "cards_reviewed": 0,
+   "cards_reviewed_auto": true
+  },
+  {
+   "date": "2026-12-05",
+   "source": "progress.md",
+   "plan_date": [
+    "2026-12-05"
+   ],
+   "subject": "QM",
+   "module": [
+    "LM5"
+   ],
+   "topics": "LM5 full recap locked (trend, DW, stationarity, AR, residual AC, RMSE, instability, RW, unit root, DF, seasonality, MA/ARMA, ARCH, cointegration, 9 steps); complete notes/PDF/cards/site",
+   "status": "done",
+   "lesson": "done",
+   "notes": "Progress follows completed lessons. LM5a+b notes rewritten in Standard Written Chinese with exam English terms; framework at front of 06; combined checklist at end of 07. PDF Day07 snapshot. Cards LM5-030–057 added; LM5-001–029 wording revised without resetting SRS.",
+   "day": 7,
+   "quiz": "-",
+   "cards_added": 28,
+   "weak": "residual-AC fail-to-reject direction; RW mean-reverting level undefined; EG H0 direction; seasonal forecast uses x_{t-3}",
    "cards_reviewed": 0,
    "cards_reviewed_auto": true
   }
