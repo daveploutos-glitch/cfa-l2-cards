@@ -1,25 +1,168 @@
 [
  {
+  "file": "CFA_L2_Economics_複習筆記_LM1-LM2_合訂本.pdf",
+  "url": "notes/CFA_L2_Economics_複習筆記_LM1-LM2_合訂本.pdf?v=5021a487",
+  "title": "Economics 複習筆記（LM1–LM2 合訂本）",
+  "subject": "ECO",
+  "chapter": "LM1–LM2",
+  "day": null,
+  "latest": true,
+  "date": "2026-12-18",
+  "size": 4664500
+ },
+ {
+  "file": "CFA_L2_Economics_目錄與使用說明.pdf",
+  "url": "notes/CFA_L2_Economics_目錄與使用說明.pdf?v=96e62627",
+  "title": "Economics 複習筆記：目錄與使用說明",
+  "subject": "ECO",
+  "chapter": "LM1–LM2",
+  "day": null,
+  "latest": true,
+  "date": "2026-12-18",
+  "size": 754065
+ },
+ {
+  "file": "LM1_匯率_理解均衡價值_複習筆記.pdf",
+  "url": "notes/LM1_匯率_理解均衡價值_複習筆記.pdf?v=9f5b07b6",
+  "title": "Economics LM1 匯率：理解均衡價值（複習筆記）",
+  "subject": "ECO",
+  "chapter": "LM1",
+  "day": null,
+  "latest": true,
+  "date": "2026-12-18",
+  "size": 2350184
+ },
+ {
+  "file": "LM2_經濟增長_複習筆記.pdf",
+  "url": "notes/LM2_經濟增長_複習筆記.pdf?v=fff271bb",
+  "title": "Economics LM2 經濟增長（複習筆記）",
+  "subject": "ECO",
+  "chapter": "LM2",
+  "day": null,
+  "latest": true,
+  "date": "2026-12-18",
+  "size": 2280408
+ },
+ {
   "file": "CFA_L2_Quant_筆記.pdf",
-  "url": "notes/CFA_L2_Quant_筆記.pdf?v=295f3c6c",
-  "title": "Quant 筆記（最新版）",
+  "url": "notes/CFA_L2_Quant_筆記.pdf?v=c2795c2b",
+  "title": "Quant 筆記（12月5日舊版）",
   "subject": "QM",
   "chapter": "全部已教內容",
   "day": null,
   "latest": true,
-  "date": "2026-12-05",
-  "size": 7266330
+  "date": "2026-12-14",
+  "size": 5103460
+ },
+ {
+  "file": "CFA_L2_Quant_複習筆記_LM1-LM7_合訂本.pdf",
+  "url": "notes/CFA_L2_Quant_複習筆記_LM1-LM7_合訂本.pdf?v=c7fca75f",
+  "title": "Quant 複習筆記（LM1–LM7 合訂本）",
+  "subject": "QM",
+  "chapter": "LM1–LM7",
+  "day": null,
+  "latest": true,
+  "date": "2026-12-16",
+  "size": 15316830
+ },
+ {
+  "file": "CFA_L2_Quant_目錄與使用說明.pdf",
+  "url": "notes/CFA_L2_Quant_目錄與使用說明.pdf?v=f6b3b327",
+  "title": "Quant 複習筆記：目錄與使用說明",
+  "subject": "QM",
+  "chapter": "LM1–LM7",
+  "day": null,
+  "latest": true,
+  "date": "2026-12-16",
+  "size": 614129
+ },
+ {
+  "file": "LM1_多元回歸基礎與假設_複習筆記.pdf",
+  "url": "notes/LM1_多元回歸基礎與假設_複習筆記.pdf?v=7a5fb84b",
+  "title": "Quant LM1 多元回歸基礎與假設（複習筆記）",
+  "subject": "QM",
+  "chapter": "LM1",
+  "day": null,
+  "latest": true,
+  "date": "2026-12-16",
+  "size": 1662742
+ },
+ {
+  "file": "LM2_模型擬合與結果解讀_複習筆記.pdf",
+  "url": "notes/LM2_模型擬合與結果解讀_複習筆記.pdf?v=5ff0c142",
+  "title": "Quant LM2 模型擬合與結果解讀（複習筆記）",
+  "subject": "QM",
+  "chapter": "LM2",
+  "day": null,
+  "latest": true,
+  "date": "2026-12-16",
+  "size": 1237054
+ },
+ {
+  "file": "LM3_模型設定錯誤_複習筆記.pdf",
+  "url": "notes/LM3_模型設定錯誤_複習筆記.pdf?v=d7c05cb7",
+  "title": "Quant LM3 模型設定錯誤（複習筆記）",
+  "subject": "QM",
+  "chapter": "LM3",
+  "day": null,
+  "latest": true,
+  "date": "2026-12-16",
+  "size": 1478544
+ },
+ {
+  "file": "LM4_回歸延伸_複習筆記.pdf",
+  "url": "notes/LM4_回歸延伸_複習筆記.pdf?v=d6cec1cb",
+  "title": "Quant LM4 回歸延伸（複習筆記）",
+  "subject": "QM",
+  "chapter": "LM4",
+  "day": null,
+  "latest": true,
+  "date": "2026-12-16",
+  "size": 1434577
+ },
+ {
+  "file": "LM5_時間序列分析_複習筆記.pdf",
+  "url": "notes/LM5_時間序列分析_複習筆記.pdf?v=40b8cf56",
+  "title": "Quant LM5 時間序列分析（複習筆記）",
+  "subject": "QM",
+  "chapter": "LM5",
+  "day": null,
+  "latest": true,
+  "date": "2026-12-16",
+  "size": 2442063
+ },
+ {
+  "file": "LM6_機器學習_複習筆記.pdf",
+  "url": "notes/LM6_機器學習_複習筆記.pdf?v=3d0d7ab1",
+  "title": "Quant LM6 機器學習（複習筆記）",
+  "subject": "QM",
+  "chapter": "LM6",
+  "day": null,
+  "latest": true,
+  "date": "2026-12-16",
+  "size": 5209480
+ },
+ {
+  "file": "LM7_大數據項目_複習筆記.pdf",
+  "url": "notes/LM7_大數據項目_複習筆記.pdf?v=9c0e198f",
+  "title": "Quant LM7 大數據項目（複習筆記）",
+  "subject": "QM",
+  "chapter": "LM7",
+  "day": null,
+  "latest": true,
+  "date": "2026-12-16",
+  "size": 2653493
  },
  {
   "file": "CFA_L2_Quant_筆記_Day07.pdf",
-  "url": "notes/CFA_L2_Quant_筆記_Day07.pdf?v=295f3c6c",
+  "url": "notes/CFA_L2_Quant_筆記_Day07.pdf?v=c2795c2b",
   "title": "Quant 筆記（Day 07 版本）",
   "subject": "QM",
   "chapter": "Day 7 · LM5b",
   "day": 7,
   "latest": false,
-  "date": "2026-12-05",
-  "size": 7266330,
+  "date": "2026-12-14",
+  "size": 5103460,
   "studied": "2026-10-08",
   "module": [
    "LM5b"
@@ -34,7 +177,7 @@
   "chapter": "Day 6 · LM5a",
   "day": 6,
   "latest": false,
-  "date": "2026-11-26",
+  "date": "2026-12-14",
   "size": 5194769,
   "studied": "2026-10-06",
   "module": [
@@ -50,7 +193,7 @@
   "chapter": "Day 5 · LM1、LM2、LM3、LM4",
   "day": 5,
   "latest": false,
-  "date": "2026-11-26",
+  "date": "2026-12-14",
   "size": 4545880,
   "studied": "2026-10-02",
   "module": [
@@ -69,7 +212,7 @@
   "chapter": "Day 4 · LM4",
   "day": 4,
   "latest": false,
-  "date": "2026-12-01",
+  "date": "2026-12-14",
   "size": 5469664,
   "studied": "2026-10-01",
   "module": [
@@ -85,7 +228,7 @@
   "chapter": "Day 3 · LM3",
   "day": 3,
   "latest": false,
-  "date": "2026-11-26",
+  "date": "2026-12-14",
   "size": 3791418,
   "studied": "2026-09-28",
   "module": [
@@ -101,7 +244,7 @@
   "chapter": "Day 2 · LM2",
   "day": 2,
   "latest": false,
-  "date": "2026-11-26",
+  "date": "2026-12-14",
   "size": 2925707,
   "studied": "2026-09-27",
   "module": [
@@ -117,7 +260,7 @@
   "chapter": "Day 1 · LM1、FND",
   "day": 1,
   "latest": false,
-  "date": "2026-11-26",
+  "date": "2026-12-14",
   "size": 2486074,
   "studied": "2026-09-26",
   "module": [
